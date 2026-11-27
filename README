@@ -1,0 +1,15 @@
+
+login: conda activate hash-ml
+logoff: conda deactivate
+
+hash-learnability-ml/
+├── README.md              # 概要・環境構築・実行手順（40点評価の要）
+├── requirements.txt       # ライブラリとバージョンの固定
+├── src/
+│   ├── hashes.py          # Tier 1〜3（全9アルゴリズム）と入力データ生成
+│   ├── features.py        # 45特徴量＋N-gram抽出ロジック
+│   └── experiments.py     # CV・モデル学習・SHAP計算・結果保存
+├── notebooks/
+│   └── analysis.ipynb     # グラフ描画（PCA/t-SNE, 精度比較, SHAP, 混同行列）
+├── results/               # 実験結果のCSV（Gitに含めてもOK）
+└── figures/               # レポート・プレゼン用の高解像度PNG画像
