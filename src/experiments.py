@@ -1,5 +1,5 @@
 """
-Main experimental pipeline for CSCI 581 final project:
+Main experimental pipeline:
   - Evaluates 5 classifiers across 3 Tiers x 3 Input Distributions (9 settings)
   - Uses 80/20 stratified split + 5-fold Stratified CV on the dev split
   - Saves metrics, confusion matrices, SHAP values, and feature matrices to results/
